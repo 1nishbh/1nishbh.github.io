@@ -25,6 +25,11 @@ aj da din vii ainvein e langyaa\
 >kal dekha aik aadmi atta safar ki dhool mein\
 gum thaa apny aap mein jaisy khusbhu phool mein
 
+>ik ojhal be-kali rahne do\
+ik rangin an-bani duniya par\
+ik khidki an-khuli rahne do
+
+
 # **W.H Auden's** 
 
 ### **Musée des Beaux Arts[^2]**
@@ -193,10 +198,10 @@ when sleep at last has come\
 on limbs that had run wild\
 what is it but nightfall?\
 no, no, not night but death;\
-**was it needless death after all?\
+**was it needless death after all?**\
 for england may keep faith\
 for all that is done and said.\
-we know thei dream; enough\
+we know their dream; enough\
 to know they dreamed and are dead;\
 and what if excess of love\
 bewildered them till they died?\
@@ -217,6 +222,30 @@ why, what could she have, being what she is?\
 was there another troy to burn?\
 
 # **Faiz Ahmed Faiz**
+
+> mujh se pahli si mohabbat miri mahbub na maang\
+main ne samjha tha ki tu hai to darakhsan hai hayat\
+tera gham hai to gham-e-dahr ka jhagda kya hai\
+teri surat se hai aalam men baharon ko sabat\
+teri ankhon ke siva duniya men rakkha kya hai\
+tu jo mil jaae to taqdir nigun ho jaae\
+yuun na tha main ne faqat chaha tha yuun ho jaae\
+aur bhi dukh hain zamane men mohabbat ke siva\
+rahaten aur bhi hain vasl ki rahat ke siva\
+\
+an-ginat sadiyon ke tarik bahimana tilism\
+resham o atlas o kamkhab men bunvae hue\
+ja-ba-ja bikte hue kucha-o-bazar men jism\
+khaak men lipte hue khuun men nahlae hue\
+\
+jism nikle hue amraz ke tannuron se\
+piip bahti hui galte hue naasuron se\
+laut jaati hai udhar bhi najar kya kije\
+ab bhi dilkash hai tira husn magar kya kije\
+
+aur bhi dukh hain zamane men mohabbat ke siva\
+rahaten aur bhi hain vasl ki rahat ke siva\
+mujh se pahli si mohabbat meri mahbub na maang
 
 # **RUMI**
 > don't be satisfied with stories, how things have gone with others. unfold your own myth.\
