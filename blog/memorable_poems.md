@@ -242,7 +242,7 @@ jism nikle hue amraz ke tannuron se\
 piip bahti hui galte hue naasuron se\
 laut jaati hai udhar bhi najar kya kije\
 ab bhi dilkash hai tira husn magar kya kije\
-
+\
 aur bhi dukh hain zamane men mohabbat ke siva\
 rahaten aur bhi hain vasl ki rahat ke siva\
 mujh se pahli si mohabbat meri mahbub na maang
